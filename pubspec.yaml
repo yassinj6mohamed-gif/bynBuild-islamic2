@@ -1,0 +1,19 @@
+name: wa_islamah
+description: تطبيق واسلاماه
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  adhan: ^2.0.0+1
+  geolocator: ^13.0.1
+  flutter_compass: ^0.8.0
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+
+flutter:
+  uses-material-design: true
